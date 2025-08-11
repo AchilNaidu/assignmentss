@@ -1,0 +1,18 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans 
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="Customer" class="com.model.Customer">
+        <property name="name" value="Achil" />
+        <property name="email" value="gmail.com" />
+        <property name="contact" value="123456789" />
+       
+    </bean>
+
+    <bean id="Address" class="com.model.Address">
+        <property name="streetAddr" value="SRM" />
+        <property name="pincode" value="625008" />
+    </bean>
+
+</beans>
